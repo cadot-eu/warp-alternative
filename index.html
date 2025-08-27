@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>warp-alternative - Community Open Source Terminal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      background: linear-gradient(135deg, #232526 0%, #414345 100%);
+      color: #f3f3f3;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(30, 30, 40, 0.95);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+      padding: 32px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5em;
+      color: #00e6e6;
+      text-align: center;
+    }
+    .badges {
+      text-align: center;
+      margin-bottom: 1.5em;
+    }
+    .badges img {
+      margin: 0 8px;
+      vertical-align: middle;
+    }
+    h2 {
+      color: #00e6e6;
+      margin-top: 2em;
+      margin-bottom: 1em;
+      border-bottom: 2px solid #00e6e6;
+      padding-bottom: 0.5em;
+    }
+    h3 {
+      color: #00cccc;
+      margin-top: 1.5em;
+      margin-bottom: 0.8em;
+    }
+    ul {
+      margin: 1em 0;
+      padding-left: 1.2em;
+    }
+    li {
+      margin-bottom: 0.5em;
+    }
+    .cta {
+      background: #00e6e6;
+      color: #232526;
+      padding: 1em;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      margin: 2em 0;
+      font-size: 1.2em;
+    }
+    .code-block {
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid #444;
+      border-radius: 8px;
+      padding: 1em;
+      margin: 1em 0;
+      font-family: 'Courier New', monospace;
+      overflow-x: auto;
+    }
+    .code-block code {
+      color: #00ff00;
+      font-size: 0.9em;
+    }
+    .installation-steps {
+      background: rgba(0, 230, 230, 0.1);
+      border-left: 4px solid #00e6e6;
+      padding: 1em;
+      margin: 1em 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .warning {
+      background: rgba(255, 165, 0, 0.1);
+      border-left: 4px solid #ffa500;
+      padding: 1em;
+      margin: 1em 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 3em;
+      color: #aaa;
+      font-size: 0.9em;
+      border-top: 1px solid #444;
+      padding-top: 2em;
+    }
+    a {
+      color: #00e6e6;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .section-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2em;
+      margin: 2em 0;
+    }
+    @media (max-width: 768px) {
+      .section-grid {
+        grid-template-columns: 1fr;
+        gap: 1em;
+      }
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>warp-alternative</h1>
+    <div class="badges">
+      <img src="https://img.shields.io/github/stars/cadot-eu/warp-alternative?style=social" alt="GitHub Stars">
+      <img src="https://img.shields.io/github/forks/cadot-eu/warp-alternative?style=social" alt="GitHub Forks">
+      <img src="https://img.shields.io/github/issues/cadot-eu/warp-alternative" alt="GitHub Issues">
+      <img src="https://img.shields.io/github/issues-pr/cadot-eu/warp-alternative" alt="GitHub PRs">
+    </div>
+    <div class="cta">
+      <span>🌍 This project is <strong>community-driven</strong>! Fork, contribute, and help us build the future of open source terminals.</span>
+    </div>
+    <h2>Key Features</h2>
+    <ul>
+      <li>Modern dark mode UI with collapsible sidebar</li>
+      <li>Tab navigation (Terminal, Chat, Agents)</li>
+      <li>Real-time status bar and service indicators</li>
+      <li>xterm.js terminal with WebSocket and custom theme</li>
+      <li>Interactive agent system (run, stop, visual feedback)</li>
+      <li>Autonomous TDD_AGENT for test-driven development</li>
+      <li>TypeScript & ESLint support</li>
+      <li>30+ Jest unit and integration tests</li>
+    </ul>
+    
+    <h2>🚀 Getting Started</h2>
+    
+    <div class="installation-steps">
+      <h3>📦 Installation</h3>
+      <div class="code-block">
+        <code># Clone the repository<br>
+git clone https://github.com/cadot-eu/warp-alternative.git<br>
+cd warp-alternative<br><br>
+# Install dependencies<br>
+npm install</code>
+      </div>
+    </div>
+
+    <div class="installation-steps">
+      <h3>⚙️ Configuration</h3>
+      <p>Copy the example environment file and configure your API keys:</p>
+      <div class="code-block">
+        <code>cp .env.example .env.local<br>
+# Edit .env.local with your credentials</code>
+      </div>
+    </div>
+
+    <div class="section-grid">
+      <div>
+        <h3>🛠️ Development Mode</h3>
+        <p>Start the development environment with hot reloading:</p>
+        <div class="code-block">
+          <code># Start Next.js dev server<br>
+npm run dev<br><br>
+# In another terminal, start WebSocket server<br>
+npm run terminal-server</code>
+        </div>
+        <p>Access the application at <strong>http://localhost:3000</strong></p>
+      </div>
+      
+      <div>
+        <h3>🏭 Production Mode</h3>
+        <p>Build and run the optimized production version:</p>
+        <div class="code-block">
+          <code># Build the application<br>
+npm run build<br><br>
+# Start production server<br>
+npm start<br><br>
+# Don't forget the terminal server<br>
+npm run terminal-server</code>
+        </div>
+      </div>
+    </div>
+
+    <h2>🧪 Testing</h2>
+    <p>warp-alternative includes comprehensive testing with Jest. Run tests to ensure everything works correctly:</p>
+    
+    <div class="section-grid">
+      <div>
+        <h3>Basic Testing</h3>
+        <div class="code-block">
+          <code># Run all tests<br>
+npm test<br><br>
+# Run tests with coverage report<br>
+npm run test:coverage</code>
+        </div>
+      </div>
+      
+      <div>
+        <h3>Development Testing</h3>
+        <div class="code-block">
+          <code># Run tests in watch mode<br>
+npm run test:watch<br><br>
+# Lint the codebase<br>
+npm run lint</code>
+        </div>
+      </div>
+    </div>
+
+    <div class="warning">
+      <strong>⚠️ Important:</strong> Make sure both the Next.js server and the WebSocket terminal server are running for full functionality.
+    </div>
+
+    <h2>How to Contribute</h2>
+    <ul>
+      <li>Fork the repository on <a href="https://github.com/cadot-eu/warp-alternative" target="_blank">GitHub</a></li>
+      <li>Clone your fork and create a feature branch</li>
+      <li>Submit a pull request with your improvements</li>
+      <li>Ideas, bug fixes, and enhancements are all welcome!</li>
+    </ul>
+    <div class="cta">
+      <span>🚀 Join us and make warp-alternative the best open source terminal for everyone!</span>
+    </div>
+    <h2>Contact & Community</h2>
+    <p>Open an issue or contact the maintainer for questions or suggestions.<br>
+    <a href="https://github.com/cadot-eu/warp-alternative/issues" target="_blank">GitHub Issues</a></p>
+    <div class="footer">
+      MIT License &copy; 2025 — warp-alternative<br>
+      <a href="https://github.com/cadot-eu/warp-alternative" target="_blank">GitHub Repository</a>
+    </div>
+  </div>
+</body>
+</html>

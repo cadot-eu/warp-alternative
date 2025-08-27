@@ -1,0 +1,21 @@
+{
+  "name": "warp-clone-server",
+  "version": "1.0.0",
+  "description": "Server components for Warp Clone",
+  "main": "terminal-server.js",
+  "scripts": {
+    "start": "node terminal-server.js",
+    "dev": "nodemon terminal-server.js"
+  },
+  "dependencies": {
+    "node-pty": "^1.0.0",
+    "socket.io": "^4.7.5",
+    "ws": "^8.15.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["terminal", "websocket", "node-pty"],
+  "author": "Warp Clone Team",
+  "license": "MIT"
+}
